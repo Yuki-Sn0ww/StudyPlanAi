@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartStudy AI - Your Personalized Study Planner</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 min-h-screen">
+  
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <i class="fas fa-graduation-cap text-3xl text-indigo-600"></i>
+        <span class="text-2xl font-bold text-gray-800">SmartStudy AI</span>
+      </div>
+      <div class="hidden md:flex space-x-6">
+        <a href="index.html" class="text-indigo-600 font-semibold">Home</a>
+        <a href="about.html" class="text-gray-600 hover:text-indigo-600 transition">About</a>
+        <a href="#features" class="text-gray-600 hover:text-indigo-600 transition">Features</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="container mx-auto px-4 py-12 text-center">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-5xl md:text-6xl font-extrabold text-gray-800 mb-6 animate-fade-in">
+        Stop Planning.<br/>Start <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">Studying.</span>
+      </h1>
+      <p class="text-xl text-gray-600 mb-8">
+        AI-powered personalized study plans that actually work. No more wasted time deciding what to study.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#create-plan" class="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-indigo-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+          Create My Study Plan <i class="fas fa-arrow-right ml-2"></i>
+        </a>
+        <a href="#how-it-works" class="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-50 transition shadow-md border-2 border-indigo-200">
+          Learn More
+        </a>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 max-w-4xl mx-auto">
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="text-3xl font-bold text-indigo-600" id="totalPlans">0</div>
+        <div class="text-gray-600 mt-2">Plans Created</div>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="text-3xl font-bold text-green-600" id="activePlans">0</div>
+        <div class="text-gray-600 mt-2">Active Students</div>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="text-3xl font-bold text-purple-600" id="avgCompletion">0%</div>
+        <div class="text-gray-600 mt-2">Avg Completion</div>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="text-3xl font-bold text-pink-600">4.8★</div>
+        <div class="text-gray-600 mt-2">Student Rating</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="bg-white py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+        Why SmartStudy AI?
+      </h2>
+      <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div class="text-center p-6">
+          <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-brain text-3xl text-indigo-600"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">AI-Powered Intelligence</h3>
+          <p class="text-gray-600">Advanced AI analyzes your syllabus, weak points, and time to create the perfect plan</p>
+        </div>
+        <div class="text-center p-6">
+          <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-target text-3xl text-purple-600"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Personalized to YOU</h3>
+          <p class="text-gray-600">Every plan is unique based on your subjects, weak topics, and available study hours</p>
+        </div>
+        <div class="text-center p-6">
+          <div class="bg-pink-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-chart-line text-3xl text-pink-600"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Track Progress</h3>
+          <p class="text-gray-600">Mark tasks complete, see your progress, and stay motivated with visual tracking</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+        How It Works
+      </h2>
+      <div class="max-w-4xl mx-auto grid md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="bg-indigo-600 text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">1</div>
+          <h4 class="font-semibold mb-2">Enter Details</h4>
+          <p class="text-sm text-gray-600">Subjects, weak topics, study hours</p>
+        </div>
+        <div class="text-center">
+          <div class="bg-purple-600 text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">2</div>
+          <h4 class="font-semibold mb-2">AI Generates Plan</h4>
+          <p class="text-sm text-gray-600">Smart algorithm creates your schedule</p>
+        </div>
+        <div class="text-center">
+          <div class="bg-pink-600 text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">3</div>
+          <h4 class="font-semibold mb-2">Follow & Track</h4>
+          <p class="text-sm text-gray-600">Complete daily tasks</p>
+        </div>
+        <div class="text-center">
+          <div class="bg-green-600 text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">4</div>
+          <h4 class="font-semibold mb-2">Ace Your Exams!</h4>
+          <p class="text-sm text-gray-600">Confident and prepared</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Create Plan Form -->
+  <section id="create-plan" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-3xl mx-auto bg-gradient-to-br from-indigo-50 to-purple-50 rounded-3xl shadow-2xl p-8 md:p-12">
+        <div class="text-center mb-8">
+          <h2 class="text-4xl font-bold text-gray-800 mb-3">
+            Create Your Study Plan
+          </h2>
+          <p class="text-gray-600">Fill in your details and let AI do the magic ✨</p>
+        </div>
+
+        <form id="studyForm" class="space-y-6">
+          <div>
+            <label class="block text-sm font-semibold text-gray-700 mb-2">
+              <i class="fas fa-user text-indigo-600 mr-2"></i>Your Name *
+            </label>
+            <input 
+              type="text" 
+              id="name" 
+              required
+              placeholder="e.g., Priya Sharma"
+              class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition">
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-gray-700 mb-2">
+              <i class="fas fa-envelope text-indigo-600 mr-2"></i>Email (Optional)
+            </label>
+            <input 
+              type="email" 
+              id="email"
+              placeholder="priya@example.com"
+              class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition">
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-gray-700 mb-2">
+              <i class="fas fa-book text-indigo-600 mr-2"></i>Subjects (comma-separated) *
+            </label>
+            <input 
+              type="text" 
+              id="subjects" 
+              required
+              placeholder="Data Structures, DBMS, Computer Networks, Operating Systems"
+              class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition">
+            <p class="text-xs text-gray-500 mt-1">Separate multiple subjects with commas</p>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-gray-700 mb-2">
+              <i class="fas fa-exclamation-triangle text-indigo-600 mr-2"></i>Weak Topics (comma-separated) *
+            </label>
+            <input 
+              type="text" 
+              id="weakTopics" 
+              required
+              placeholder="Graph Algorithms, Normalization, TCP/IP Protocol, Deadlock"
+              class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition">
+            <p class="text-xs text-gray-500 mt-1">Topics you need to focus on more</p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-2">
+                <i class="fas fa-clock text-indigo-600 mr-2"></i>Daily Study Hours *
+              </label>
+              <input 
+                type="number" 
+                id="dailyHours" 
+                min="1" 
+                max="12" 
+                value="4" 
+                required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition">
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-2">
+                <i class="fas fa-calendar text-indigo-600 mr-2"></i>Exam Date *
+              </label>
+              <input 
+                type="date" 
+                id="examDate" 
+                required
+                class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition">
+            </div>
+          </div>
+
+          <button 
+            type="submit" 
+            id="submitBtn"
+            class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-4 rounded-xl font-bold text-lg hover:from-indigo-700 hover:to-purple-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+            <i class="fas fa-magic mr-2"></i>Generate My Study Plan
+          </button>
+        </form>
+
+        <div id="loading" class="hidden">
+          <div class="text-center mt-8 p-8 bg-white rounded-xl">
+            <div class="animate-spin rounded-full h-16 w-16 border-b-4 border-indigo-600 mx-auto mb-4"></div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Creating Your Perfect Plan...</h3>
+            <p class="text-gray-600">Our AI is analyzing your requirements</p>
+            <div class="mt-4 flex justify-center space-x-2">
+              <div class="w-2 h-2 bg-indigo-600 rounded-full animate-bounce"></div>
+              <div class="w-2 h-2 bg-purple-600 rounded-full animate-bounce" style="animation-delay: 0.1s"></div>
+              <div class="w-2 h-2 bg-pink-600 rounded-full animate-bounce" style="animation-delay: 0.2s"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="error" class="hidden mt-6 p-4 bg-red-50 border-2 border-red-200 rounded-xl">
+          <div class="flex items-start">
+            <i class="fas fa-exclamation-circle text-red-600 text-xl mr-3 mt-1"></i>
+            <div>
+              <h4 class="font-semibold text-red-800">Error Creating Plan</h4>
+              <p class="text-red-600 text-sm" id="errorMessage"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="container mx-auto px-4 text-center">
+      <div class="mb-4">
+        <i class="fas fa-graduation-cap text-4xl text-indigo-400"></i>
+      </div>
+      <h3 class="text-2xl font-bold mb-2">SmartStudy AI</h3>
+      <p class="text-gray-400 mb-4">Empowering students to study smarter, not harder</p>
+      <div class="flex justify-center space-x-6 mb-4">
+        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter text-xl"></i></a>
+        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin text-xl"></i></a>
+        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-github text-xl"></i></a>
+      </div>
+      <p class="text-gray-500 text-sm">© 2026 NextQuantum Team. Built for EdTech Innovation Hackathon.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
